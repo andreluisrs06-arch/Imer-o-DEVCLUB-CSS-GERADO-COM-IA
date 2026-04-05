@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background-color: black; /*cor do fundo*/
+    color: white; /*cor dos textos*/
+    padding: 60px; 
+    display: flex; /* Mostra os itens - habilita superpoderes*/
+    flex-direction: column;
+    align-items: center;
+
+}
+
+h1 {
+    font-size: 40px;     /*tamanho da fonte do titulo*/
+    color: #fafafa;
+    font-weight: bold;
+}
+
+h2{
+    font-size: 18px;
+    font-weight: normal;
+    margin-top: 14px;
+    margin-bottom: 4px;
+}
+
+span {       /* coloração de uma coisa especifica*/
+    color: #22c55e;   
+}  
+
+p { 
+    color: #71717a;
+    margin: 10px;      /*margem de diferença*/
+}
+
+textarea {
+    resize: none;  
+    width: 100%; /*largura*/
+    max-width: 640px;
+    padding: 16px; /*serve para dar uma distanciada da borda*/
+    border: 1px solid #27272a; /* trocar a cor da borda*/
+    border-radius: 10px; /* serve para arreddondar a borda*/
+    background: #141419;
+    color: #fafafa;
+    outline: none;
+    margin-top: 20px;
+}
+
+button {
+    width: 100%;
+    max-width: 640px;
+    background: #22c55e;
+    font-size: 16px;
+    font-weight: bold; /*para deixar o texto mais grosso*/
+    border-radius: 10px;
+    border: none;
+    padding: 14px;
+    cursor: pointer;
+    margin-top: 10px; 
+    /* tipos de margens especificas de um display: 
+        top - cima
+        bottom - baixo
+        left - esquerda
+        right - direita
+    */
+
+} 
+
+.bloco-codigo{
+    background: #141419;
+    border: 1px solid #27272a;
+    border-radius: 12px;
+    padding: 16px;
+    font-size: 14px;
+    color: #34d399;
+    line-height: 2;
+    overflow: auto;
+    width: 100%;
+    max-width: 640px;
+    
+}
+
+.resultado-codigo{
+    width: 100%;
+    max-width: 640px;
+    height: 100%;
+    min-height: 350px;
+    border: 1px solid #27272a;
+    border-radius: 12px;
+    background: #141419;
+
+}
+
